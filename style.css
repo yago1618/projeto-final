@@ -1,0 +1,84 @@
+:root {
+    --cor-principal: rgb(230, 230, 230);
+    --cor-secundaria: rgb(168, 168, 168);
+    --cor-terciaria: rgb(119, 119, 119);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+    background: linear-gradient(180deg, var(--cor-secundaria) 30%, var(--cor-terciaria) 70%, gray 100%);
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    font-size: 5vw;
+    background: linear-gradient(180deg, var(--cor-terciaria) 15%, white 50%, var(--cor-terciaria) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: -4px -4px  rgb(214, 214, 214);
+}
+
+main {
+    width: 100vw;
+    height: 70vh;
+    display: flex;
+}
+
+div {
+    width: 25vw;
+    height: 70vh;
+    display: flex;
+}
+
+#esquerda {
+    background: linear-gradient(90deg, var(--cor-secundaria) 90%, var(--cor-terciaria) 100%);
+    justify-content: center;
+    align-content: center;
+    display: table-row;
+    padding: 20px;
+}
+
+#meio {
+    width: 50vw;
+}
+
+#direita {
+    background: linear-gradient(-90deg, var(--cor-secundaria) 90%, var(--cor-terciaria) 100%);
+}
+
+footer {
+    background: linear-gradient(0deg, var(--cor-secundaria) 30%, var(--cor-terciaria) 70%, gray 100%);
+    width: 100vw;
+    height: 15vh;
+}
+
+button {
+    font-size-adjust: 0.5;
+    height: 8vh;
+    width: 20vw;
+    border-radius: 15px;
+    border-style: ridge;
+    background: linear-gradient(180deg, white 0%, var(--cor-principal) 30%, var(--cor-terciaria) 100%);
+    background-blend-mode: color;
+}
+
+button:hover {
+    background-color: rgb(0, 0, 0, 0.15);
+
+}
+
+button:active {
+    background: linear-gradient(0deg, white 0%, var(--cor-principal) 30%, var(--cor-terciaria) 100%);
+    background-color: rgb(0, 0, 0, 0.3);
+    border-style:groove;
+}
