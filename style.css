@@ -23,7 +23,7 @@ header {
 h1 {
     font-size: 5vw;
     background: linear-gradient(180deg, var(--cor-terciaria) 15%, white 50%, var(--cor-terciaria) 100%);
-    -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
     text-shadow: -4px -4px  rgb(214, 214, 214);
 }
@@ -54,6 +54,7 @@ div {
 
 #direita {
     background: linear-gradient(-90deg, var(--cor-secundaria) 90%, var(--cor-terciaria) 100%);
+    padding: 10px;
 }
 
 footer {
@@ -63,7 +64,7 @@ footer {
 }
 
 button {
-    font-size-adjust: 0.5;
+    font-size: 2rem;
     height: 8vh;
     width: 20vw;
     border-radius: 15px;
